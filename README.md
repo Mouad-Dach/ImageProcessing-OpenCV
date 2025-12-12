@@ -150,6 +150,4 @@ Chaque exercice produit des visualisations comparatives :
 
 
 
-<p align="center">
-  <i>Travail réalisé dans le cadre du cours de Computer Vision</i>
-</p>
+
